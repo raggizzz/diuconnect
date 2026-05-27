@@ -1,0 +1,114 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.clickPermission == true;
+    }
+
+    function userDocRef() {
+      return /databases/$(database)/documents/users/$(request.auth.uid);
+    }
+
+    function hasUserRef(refs) {
+      return isSignedIn() &&
+        refs is list &&
+        refs.hasAny([userDocRef()]);
+    }
+
+    match /users/{document} {
+      allow create: if request.auth.uid == document;
+      allow read: if request.auth.uid == document;
+      allow write: if request.auth.uid == document;
+      allow delete: if request.auth.uid == document;
+    }
+
+    match /post_content/{document} {
+      allow create: if isAdmin();
+      allow read: if true;
+      allow write: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    match /user_main_informations/{document} {
+      allow create: if isAdmin() || hasUserRef(request.resource.data.referenciaUsuario);
+      allow read: if true;
+      allow update: if isAdmin() || hasUserRef(resource.data.referenciaUsuario);
+      allow delete: if isAdmin() || hasUserRef(resource.data.referenciaUsuario);
+    }
+
+    match /notification/{document} {
+      allow create: if isAdmin() || hasUserRef(request.resource.data.notificUserReference);
+      allow read: if true;
+      allow update: if isAdmin() || hasUserRef(resource.data.notificUserReference);
+      allow delete: if isAdmin() || hasUserRef(resource.data.notificUserReference);
+    }
+
+    match /autoexame/{document} {
+      allow create: if isAdmin() || hasUserRef(request.resource.data.autoexameUserReference);
+      allow read: if true;
+      allow update: if isAdmin() || hasUserRef(resource.data.autoexameUserReference);
+      allow delete: if isAdmin() || hasUserRef(resource.data.autoexameUserReference);
+    }
+
+    match /consulta/{document} {
+      allow create: if isAdmin() || hasUserRef(request.resource.data.consultaUserReference);
+      allow read: if true;
+      allow update: if isAdmin() || hasUserRef(resource.data.consultaUserReference);
+      allow delete: if isAdmin() || hasUserRef(resource.data.consultaUserReference);
+    }
+
+    match /sintoma/{document} {
+      allow create: if isAdmin() || hasUserRef(request.resource.data.sintomaUserReference);
+      allow read: if true;
+      allow update: if isAdmin() || hasUserRef(resource.data.sintomaUserReference);
+      allow delete: if isAdmin() || hasUserRef(resource.data.sintomaUserReference);
+    }
+
+    match /colica/{document} {
+      allow create: if isAdmin() || hasUserRef(request.resource.data.colicaUserReference);
+      allow read: if true;
+      allow update: if isAdmin() || hasUserRef(resource.data.colicaUserReference);
+      allow delete: if isAdmin() || hasUserRef(resource.data.colicaUserReference);
+    }
+
+    match /sangramento/{document} {
+      allow create: if isAdmin() || hasUserRef(request.resource.data.sangrUserReference);
+      allow read: if true;
+      allow update: if isAdmin() || hasUserRef(resource.data.sangrUserReference);
+      allow delete: if isAdmin() || hasUserRef(resource.data.sangrUserReference);
+    }
+
+    match /malEstar/{document} {
+      allow create: if isAdmin() || hasUserRef(request.resource.data.malEstarUserReference);
+      allow read: if true;
+      allow update: if isAdmin() || hasUserRef(resource.data.malEstarUserReference);
+      allow delete: if isAdmin() || hasUserRef(resource.data.malEstarUserReference);
+    }
+
+    match /emotional/{document} {
+      allow create: if isAdmin() || hasUserRef(request.resource.data.emotionalUserReference);
+      allow read: if true;
+      allow update: if isAdmin() || hasUserRef(resource.data.emotionalUserReference);
+      allow delete: if isAdmin() || hasUserRef(resource.data.emotionalUserReference);
+    }
+
+    match /exame/{document} {
+      allow create: if isAdmin() || hasUserRef(request.resource.data.exameUserReference);
+      allow read: if true;
+      allow update: if isAdmin() || hasUserRef(resource.data.exameUserReference);
+      allow delete: if isAdmin() || hasUserRef(resource.data.exameUserReference);
+    }
+
+    match /premadeExam/{document} {
+      allow create: if isAdmin() || hasUserRef(request.resource.data.otherExamUserReference);
+      allow read: if true;
+      allow update: if isAdmin() || hasUserRef(resource.data.otherExamUserReference);
+      allow delete: if isAdmin() || hasUserRef(resource.data.otherExamUserReference);
+    }
+  }
+}

@@ -1,0 +1,112 @@
+﻿Analyzing DiuConnect...                                         
+
+   info - The imported package 'crypto' isn't a dependency of the importing package - lib\auth\firebase_auth\apple_auth.dart:4:8 - depend_on_referenced_packages
+warning - The value of the field '_phoneAuthVerificationCode' isn't used - lib\auth\firebase_auth\firebase_auth_manager.dart:53:11 - unused_field
+warning - The value of the field '_webPhoneAuthConfirmationResult' isn't used - lib\auth\firebase_auth\firebase_auth_manager.dart:55:23 - unused_field
+   info - Don't invoke 'print' in production code - lib\auth\firebase_auth\firebase_auth_manager.dart:67:9 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:73:30 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:74:30 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\auth\firebase_auth\firebase_auth_manager.dart:90:9 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:97:30 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:98:30 - use_build_context_synchronously
+warning - The method doesn't override an inherited method - lib\auth\firebase_auth\firebase_auth_manager.dart:108:10 - override_on_non_overriding_member
+   info - Don't invoke 'print' in production code - lib\auth\firebase_auth\firebase_auth_manager.dart:114:9 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:120:30 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:121:30 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:123:48 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:139:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:140:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:142:46 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:148:26 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:150:44 - use_build_context_synchronously
+warning - The value of the local variable 'e' isn't used - lib\auth\firebase_auth\firebase_auth_manager.dart:216:15 - unused_local_variable
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:326:54 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:329:59 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:332:33 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:336:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\auth\firebase_auth\firebase_auth_manager.dart:337:28 - use_build_context_synchronously
+  error - The method 'updateEmail' isn't defined for the type 'User' - lib\auth\firebase_auth\firebase_user_provider.dart:29:19 - undefined_method
+   info - Assignment to a variable of type 'void' - lib\auth\firebase_auth\firebase_user_provider.dart:69:27 - void_checks
+   info - Assignment to a variable of type 'void' - lib\auth\firebase_auth\firebase_user_provider.dart:70:28 - void_checks
+  error - The class 'GoogleSignIn' doesn't have an unnamed constructor - lib\auth\firebase_auth\google_auth.dart:5:23 - new_with_undefined_constructor_default
+  error - The method 'signIn' isn't defined for the type 'GoogleSignIn' - lib\auth\firebase_auth\google_auth.dart:14:43 - undefined_method
+warning - This 'onError' handler must return a value assignable to 'AggregateQuerySnapshot', but ends without returning a value - lib\backend\backend.dart:535:47 - body_might_complete_normally_catch_error
+   info - Don't invoke 'print' in production code - lib\backend\backend.dart:536:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\backend\backend.dart:553:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\backend\backend.dart:558:18 - avoid_print
+   info - Don't invoke 'print' in production code - lib\backend\backend.dart:582:18 - avoid_print
+   info - Don't invoke 'print' in production code - lib\backend\backend.dart:647:18 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\components\autoexame\autoexame_widget.dart:195:33 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\components\autoexame\autoexame_widget.dart:511:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\components\colica\colica_widget.dart:436:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\components\consulta\consulta_widget.dart:193:33 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\components\consulta\consulta_widget.dart:507:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\components\emocional\emocional_widget.dart:351:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\components\exame_geral\exame_geral_widget.dart:558:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\components\exame_preventivo\exame_preventivo_widget.dart:460:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\components\exame_transvaginal\exame_transvaginal_widget.dart:461:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\components\geral_sintoma\geral_sintoma_widget.dart:435:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\components\malestar\malestar_widget.dart:432:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\components\notific_geral\notific_geral_widget.dart:190:33 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\components\notific_geral\notific_geral_widget.dart:510:21 - use_build_context_synchronously
+   info - The parameter name 'count' matches a visible type name - lib\components\sangramento\sangramento_widget.dart:265:40 - avoid_types_as_parameter_names
+   info - The parameter name 'count' matches a visible type name - lib\components\sangramento\sangramento_widget.dart:275:39 - avoid_types_as_parameter_names
+   info - Don't use 'BuildContext's across async gaps - lib\components\sangramento\sangramento_widget.dart:419:21 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\flutter_flow\flutter_flow_calendar.dart:80:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\flutter_flow\flutter_flow_calendar.dart:82:42 - deprecated_member_use
+   info - Invalid use of a private type in a public API - lib\flutter_flow\flutter_flow_count_controller.dart:28:3 - library_private_types_in_public_api
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\flutter_flow\flutter_flow_drop_down.dart:187:7 - deprecated_member_use
+   info - Function literals shouldn't be passed to 'forEach' - lib\flutter_flow\flutter_flow_model.dart:129:44 - avoid_function_literals_in_foreach_calls
+   info - Use 'TypeName _' instead of a type literal - lib\flutter_flow\flutter_flow_model.dart:156:10 - type_literal_in_constant_pattern
+   info - Use 'TypeName _' instead of a type literal - lib\flutter_flow\flutter_flow_model.dart:158:10 - type_literal_in_constant_pattern
+   info - Use 'TypeName _' instead of a type literal - lib\flutter_flow\flutter_flow_model.dart:160:10 - type_literal_in_constant_pattern
+   info - Use 'TypeName _' instead of a type literal - lib\flutter_flow\flutter_flow_model.dart:162:10 - type_literal_in_constant_pattern
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\flutter_flow\flutter_flow_util.dart:73:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\flutter_flow\flutter_flow_util.dart:97:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\flutter_flow\flutter_flow_util.dart:112:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\flutter_flow\flutter_flow_util.dart:116:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\flutter_flow\flutter_flow_util.dart:166:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\flutter_flow\flutter_flow_util.dart:170:52 - deprecated_member_use
+   info - Use 'TypeName _' instead of a type literal - lib\flutter_flow\flutter_flow_util.dart:323:10 - type_literal_in_constant_pattern
+   info - Use 'TypeName _' instead of a type literal - lib\flutter_flow\flutter_flow_util.dart:326:10 - type_literal_in_constant_pattern
+   info - Don't invoke 'print' in production code - lib\flutter_flow\flutter_flow_video_player.dart:153:9 - avoid_print
+warning - This default clause is covered by the previous cases - lib\flutter_flow\nav\serialization_util.dart:91:7 - unreachable_switch_default
+   info - Don't invoke 'print' in production code - lib\flutter_flow\nav\serialization_util.dart:96:5 - avoid_print
+   info - The constant name 'String' isn't a lowerCamelCase identifier - lib\flutter_flow\nav\serialization_util.dart:169:3 - constant_identifier_names
+   info - The constant name 'DateTime' isn't a lowerCamelCase identifier - lib\flutter_flow\nav\serialization_util.dart:171:3 - constant_identifier_names
+   info - The constant name 'DateTimeRange' isn't a lowerCamelCase identifier - lib\flutter_flow\nav\serialization_util.dart:172:3 - constant_identifier_names
+   info - The constant name 'LatLng' isn't a lowerCamelCase identifier - lib\flutter_flow\nav\serialization_util.dart:173:3 - constant_identifier_names
+   info - The constant name 'Color' isn't a lowerCamelCase identifier - lib\flutter_flow\nav\serialization_util.dart:174:3 - constant_identifier_names
+   info - The constant name 'FFPlace' isn't a lowerCamelCase identifier - lib\flutter_flow\nav\serialization_util.dart:175:3 - constant_identifier_names
+   info - The constant name 'FFUploadedFile' isn't a lowerCamelCase identifier - lib\flutter_flow\nav\serialization_util.dart:176:3 - constant_identifier_names
+   info - The constant name 'JSON' isn't a lowerCamelCase identifier - lib\flutter_flow\nav\serialization_util.dart:177:3 - constant_identifier_names
+   info - The constant name 'Document' isn't a lowerCamelCase identifier - lib\flutter_flow\nav\serialization_util.dart:179:3 - constant_identifier_names
+   info - The constant name 'DocumentReference' isn't a lowerCamelCase identifier - lib\flutter_flow\nav\serialization_util.dart:180:3 - constant_identifier_names
+   info - Don't invoke 'print' in production code - lib\flutter_flow\nav\serialization_util.dart:240:5 - avoid_print
+   info - Invalid use of a private type in a public API - lib\main.dart:35:10 - library_private_types_in_public_api
+   info - Don't use 'BuildContext's across async gaps - lib\pages\a_acesso_adm\a_acesso_adm_widget.dart:452:33 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\a_acesso_adm\a_acesso_adm_widget.dart:486:45 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\a_adm_edit_page\a_adm_edit_page_widget.dart:354:37 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\a_adm_edit_page\a_adm_edit_page_widget.dart:410:39 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\a_adm_main\a_adm_main_widget.dart:120:45 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\a_adm_main\a_adm_main_widget.dart:122:33 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\b_change_password\b_change_password_widget.dart:326:35 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\b_change_password\b_change_password_widget.dart:378:47 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\b_homepage_credencials\b_homepage_credencials_widget.dart:563:41 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\b_homepage_credencials\b_homepage_credencials_widget.dart:603:53 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\b_homepage_credencials\b_homepage_credencials_widget.dart:693:43 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\b_homepage_credencials\b_homepage_credencials_widget.dart:719:55 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\b_homepage_credencials\b_homepage_credencials_widget.dart:1481:45 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\b_homepage_credencials\b_homepage_credencials_widget.dart:1540:53 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\c_main\c_main_widget.dart:295:37 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\c_main\c_main_widget.dart:297:25 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\c_main\c_main_widget.dart:343:37 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\c_main\c_main_widget.dart:345:25 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\d_aba_info\d_aba_info_widget.dart:310:41 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\d_aba_info\d_aba_info_widget.dart:312:29 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\d_aba_info\d_aba_info_widget.dart:360:41 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\d_aba_info\d_aba_info_widget.dart:362:29 - use_build_context_synchronously
+   info - The parameter name 'count' matches a visible type name - lib\pages\e_inicial_config\e_inicial_config_widget.dart:506:68 - avoid_types_as_parameter_names
+   info - The parameter name 'count' matches a visible type name - lib\pages\e_inicial_config\e_inicial_config_widget.dart:521:67 - avoid_types_as_parameter_names
+   info - Don't use 'BuildContext's across async gaps - lib\pages\e_inicial_config\e_inicial_config_widget.dart:1147:27 - use_build_context_synchronously
+

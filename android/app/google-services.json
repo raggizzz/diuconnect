@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "156437620901",
+    "project_id": "d-i-u-conecta-5hq7h1",
+    "storage_bucket": "d-i-u-conecta-5hq7h1.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156437620901:android:780b8f010d1adcc5fcc54c",
+        "android_client_info": {
+          "package_name": "com.diuconecta.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuX1wHkn00fG8DcTMZglSOYrZN2r46s2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156437620901:android:70b9495517f1d0adfcc54c",
+        "android_client_info": {
+          "package_name": "com.mycompany.diuconecta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuX1wHkn00fG8DcTMZglSOYrZN2r46s2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

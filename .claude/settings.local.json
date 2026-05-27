@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep:*)",
+      "Bash(grep -v \"^.*:class\\\\|^.*:  const\\\\|^.*:  final\\\\|^.*:    required\\\\|^.*:  late\\\\|^.*:  //\\\\|^.*:      \\\\|^.*:    //\")",
+      "Bash(node -e \":*)",
+      "Bash(node -e ':*)",
+      "Bash(flutter analyze:*)",
+      "Bash(grep -v \"^$\")",
+      "Bash(wc -l /c/Users/igorp/Documents/DiuConnect/lib/pages/*/*/widget.dart)",
+      "Bash(find /c/Users/igorp/Documents/DiuConnect -name \"pubspec.yaml\" -exec head -50 {} \\\\;)",
+      "Bash(xargs wc:*)",
+      "Bash(flutter devices:*)",
+      "Bash(start cmd:*)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(flutter build:*)",
+      "Bash(dir \"C:\\\\Users\\\\igorp\\\\Documents\\\\DiuConnect\\\\assets\\\\images\\\\cards\\\\editorial\" /b)",
+      "Bash(du -sh /c/Users/igorp/Documents/DiuConnect/assets/images/cards/*/)",
+      "Bash(python3 -c \"from PIL import Image; img = Image.open\\('/c/Users/igorp/Documents/DiuConnect/assets/images/cards/editorial/o_que_e.png'\\); print\\(img.size, img.mode\\)\")",
+      "Bash(python3.exe -c \"from PIL import Image; img = Image.open\\('C:/Users/igorp/Documents/DiuConnect/assets/images/cards/editorial/o_que_e.png'\\); print\\(img.size, img.mode\\)\")",
+      "Bash(py -3 -c \"from PIL import Image; img = Image.open\\('C:/Users/igorp/Documents/DiuConnect/assets/images/cards/editorial/o_que_e.png'\\); print\\(img.size, img.mode\\)\")",
+      "Bash(py -3 \"C:/Users/igorp/AppData/Local/Temp/compress_editorial.py\")",
+      "Bash(find \"C:\\\\Users\\\\igorp\\\\Documents\\\\DiuConnect\\\\lib\\\\pages\" -name \"*_widget.dart\" -exec wc -l {} \\\\;)"
+    ]
+  }
+}
